@@ -63,3 +63,4 @@ la división de funcionalidades se podrían hacer dinámicos los formularios y
 búsquedas. 
 
 #### Arquitectura del Sistema
+![](https://github.com/DanielROJ/AngularMiniProject/blob/master/ImagesWiki/arquitecura.png)
