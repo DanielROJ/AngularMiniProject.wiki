@@ -1,7 +1,7 @@
 ## Angular Mini Project
 
 ### Frontend : Angular - Bakend: Node js
-
+![](https://github.com/DanielROJ/AngularMiniProject/blob/master/ImagesWiki/neonNode.png)  - - - - -  ![](https://github.com/DanielROJ/AngularMiniProject/blob/master/ImagesWiki/angularNeon.png)
 #### Tecnologias utilizadas:
 ##### Frontend:
 ● Angular 6+
