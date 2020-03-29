@@ -62,4 +62,4 @@ información de la aplicación, para mejorar a futuro se puede retocar el estilo
 la división de funcionalidades se podrían hacer dinámicos los formularios y
 búsquedas. 
 
-####Arquitectura del Sistema
+#### Arquitectura del Sistema
